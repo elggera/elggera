@@ -38,8 +38,6 @@
   <img src="./assets/icons/figma.svg" alt="Figma" title="Figma" width="48" height="48">
 </p>
 
-<sub><code>#d3</code> <code>#typescript</code> <code>#dataviz</code> <code>#legacy</code> <code>#componentes</code></sub>
-
 ### `> commits`
 
 <picture>
