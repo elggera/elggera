@@ -16,10 +16,17 @@
 ### `> stack`
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,sass,angular,astro,git&perline=12" />
+  <img src="https://skillicons.dev/icons?i=ts,js,sass,angular,d3,astro,git&perline=12" />
 </p>
 
-`D3.js` · `Kendo UI` · `video.js` · `REST` · `SOAP` · `HLS` · `Exportación a Excel`
+<p>
+  <img src="https://img.shields.io/badge/Kendo_UI-0B0B0C?style=for-the-badge" alt="Kendo UI" />
+  <img src="https://img.shields.io/badge/video.js-0B0B0C?style=for-the-badge" alt="video.js" />
+  <img src="https://img.shields.io/badge/REST-0B0B0C?style=for-the-badge" alt="REST" />
+  <img src="https://img.shields.io/badge/SOAP-0B0B0C?style=for-the-badge" alt="SOAP" />
+  <img src="https://img.shields.io/badge/HLS-0B0B0C?style=for-the-badge" alt="HLS" />
+  <img src="https://img.shields.io/badge/Exportaci%C3%B3n_a_Excel-0B0B0C?style=for-the-badge" alt="Exportación a Excel" />
+</p>
 
 ### `> commits`
 
