@@ -44,5 +44,3 @@
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elggera/elggera/output/snake-dark.svg">
   <img alt="snake" src="https://raw.githubusercontent.com/elggera/elggera/output/snake-light.svg" width="100%">
 </picture>
-
-<p align="center"><sub><code>~/elggera $ exit</code> · hecho en Monterrey, N.L. 🧡</sub></p>
