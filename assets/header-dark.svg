@@ -67,7 +67,7 @@
 <circle class="n" cx="1065.4" cy="221.7" r="5" style="animation-delay:-1.7s"/>
 <g class="fade"><text x="64" y="92" class="mono" font-size="16" fill="#FF9638">~/elggera <tspan fill="#A8A29E">$ whoami</tspan></text></g>
 <g class="fade" style="animation-delay:.25s"><text x="62" y="165" class="sans" font-size="62" font-weight="800" fill="#F5F5F4" letter-spacing="-2">Gerardo Mayor<tspan fill="#FF9638">.</tspan></text></g>
-<g class="fade" style="animation-delay:.5s"><text x="64" y="210" class="mono" font-size="20" fill="#A8A29E">Frontend Developer <tspan fill="#FF9638">/</tspan> Data Visualization</text></g>
-<g class="fade" style="animation-delay:.75s"><text x="64" y="270" class="mono" font-size="15" fill="#A8A29E"><tspan fill="#FFB877">●</tspan> Angular · TypeScript · D3.js <tspan fill="#FF9638" class="cur">▍</tspan></text></g>
+<g class="fade" style="animation-delay:.5s"><text x="64" y="210" class="mono" font-size="20" fill="#A8A29E">Ingeniero de Software <tspan fill="#FF9638">·</tspan> Frontend Developer</text></g>
+<g class="fade" style="animation-delay:.75s"><text x="64" y="270" class="mono" font-size="15" fill="#A8A29E"><tspan fill="#FFB877">●</tspan> TypeScript · D3.js · Angular <tspan fill="#FF9638" class="cur">▍</tspan></text></g>
 <text x="1160" y="316" text-anchor="end" class="mono" font-size="13" fill="#A8A29E">elggera.com</text>
 </svg>

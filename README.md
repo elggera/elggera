@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
-  <img alt="Gerardo Mayor — Frontend Developer / Data Visualization" src="./assets/header-dark.svg" width="100%">
+  <img alt="Gerardo Mayor — Ingeniero de Software · Frontend Developer" src="./assets/header-dark.svg" width="100%">
 </picture>
 
 <p align="center">
@@ -16,17 +16,29 @@
 ### `> stack`
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,sass,angular,d3,astro,git&perline=12" />
+  <img src="./assets/icons/typescript.svg" alt="TypeScript" title="TypeScript" width="48" height="48">
+  <img src="./assets/icons/javascript.svg" alt="JavaScript" title="JavaScript" width="48" height="48">
+  <img src="./assets/icons/angular.svg" alt="Angular" title="Angular" width="48" height="48">
+  <img src="./assets/icons/d3.svg" alt="D3.js" title="D3.js" width="48" height="48">
+  <img src="./assets/icons/sass.svg" alt="Sass" title="Sass" width="48" height="48">
+  <img src="./assets/icons/html.svg" alt="HTML" title="HTML" width="48" height="48">
+  <img src="./assets/icons/css.svg" alt="CSS" title="CSS" width="48" height="48">
+  <img src="./assets/icons/astro.svg" alt="Astro" title="Astro" width="48" height="48">
+  <img src="./assets/icons/kendo-ui.svg" alt="Kendo UI" title="Kendo UI" width="48" height="48">
+  <br>
+  <img src="./assets/icons/apis.svg" alt="REST · SOAP · WebSocket" title="REST · SOAP · WebSocket" width="48" height="48">
+  <img src="./assets/icons/nodejs.svg" alt="Node.js" title="Node.js" width="48" height="48">
+  <img src="./assets/icons/express.svg" alt="Express" title="Express" width="48" height="48">
+  <img src="./assets/icons/python.svg" alt="Python" title="Python" width="48" height="48">
+  <img src="./assets/icons/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" width="48" height="48">
+  <br>
+  <img src="./assets/icons/git.svg" alt="Git" title="Git" width="48" height="48">
+  <img src="./assets/icons/github.svg" alt="GitHub" title="GitHub" width="48" height="48">
+  <img src="./assets/icons/vercel.svg" alt="Vercel" title="Vercel" width="48" height="48">
+  <img src="./assets/icons/figma.svg" alt="Figma" title="Figma" width="48" height="48">
 </p>
 
-<p>
-  <img src="https://img.shields.io/badge/Kendo_UI-0B0B0C?style=for-the-badge" alt="Kendo UI" />
-  <img src="https://img.shields.io/badge/video.js-0B0B0C?style=for-the-badge" alt="video.js" />
-  <img src="https://img.shields.io/badge/REST-0B0B0C?style=for-the-badge" alt="REST" />
-  <img src="https://img.shields.io/badge/SOAP-0B0B0C?style=for-the-badge" alt="SOAP" />
-  <img src="https://img.shields.io/badge/HLS-0B0B0C?style=for-the-badge" alt="HLS" />
-  <img src="https://img.shields.io/badge/Exportaci%C3%B3n_a_Excel-0B0B0C?style=for-the-badge" alt="Exportación a Excel" />
-</p>
+<sub><code>#d3</code> <code>#typescript</code> <code>#dataviz</code> <code>#legacy</code> <code>#componentes</code></sub>
 
 ### `> commits`
 
